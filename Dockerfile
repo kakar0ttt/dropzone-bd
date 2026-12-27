@@ -7,7 +7,8 @@ FROM node:22-slim AS builder
 
 ENV PNPM_HOME="/pnpm"
 ENV PATH="$PNPM_HOME:$PATH"
-RUN corepack enable && corepack prepare pnpm@10.4.1 --activate
+ENV npm_config_manage_package_manager_versions=false
+RUN corepack enable && corepack prepare pnpm@10.18.0 --activate
 
 WORKDIR /app
 
@@ -26,7 +27,8 @@ FROM node:22-slim AS prod-deps
 
 ENV PNPM_HOME="/pnpm"
 ENV PATH="$PNPM_HOME:$PATH"
-RUN corepack enable && corepack prepare pnpm@10.4.1 --activate
+ENV npm_config_manage_package_manager_versions=false
+RUN corepack enable && corepack prepare pnpm@10.18.0 --activate
 
 WORKDIR /app
 
