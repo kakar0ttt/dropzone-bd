@@ -1,0 +1,228 @@
+# Project TODO
+
+- [x] Establish the DropZone BD product data model for users, player profiles, organizations, squads, roster membership, tournaments, match results, rankings, tryouts, applications, news, and evidence.
+- [x] Build a dark cinematic public shell with Barlow Condensed and Inter, near-black surfaces, gold primary actions, tactical-green accents, map-grid texture, responsive navigation, and accessible focus states.
+- [x] Build the public homepage with a featured event hero, exact match-status strip labels, lobby schedule, standings, player spotlight, open tryouts, and community news.
+- [x] Build player profile pages with PUBG Mobile UID, exact role and availability labels, district and university information, verified statistics, team history, and achievements.
+- [x] Build team and organization pages with roster designations, ownership summary, map-performance cards, last-five form strip, roster and tournament history, and media links.
+- [x] Build tournament directory and tournament detail pages with exact format labels, scoring preset display, map rotation, roster-lock date, eligibility, evidence policy, team registration, schedule, and standings.
+- [x] Build a match center with exact result-status labels, placement and elimination breakdown, evidence status, referee review state, and dispute timeline.
+- [x] Build rankings hub with exact category labels, filters, player and team tables, rating breakdowns, and a sample-size warning on every displayed rating.
+- [x] Build a free-agent board and tryout listings with player availability, team requirements, controlled applications, and visible application status tracking.
+- [x] Build authenticated organizer and captain workflows for tournament creation, team management, score entry, and collaboration with external scrim or tournament organizers.
+- [x] Add database schema, typed backend procedures, seed-safe empty states, and role-based access safeguards for Player, Captain, Organizer, Referee, and Admin.
+- [x] Add test coverage for exact label constants, scoring calculations, rating sample-size warnings, and core event workflow utilities.
+- [x] Write hosting, operations, collaboration, data-entry, and external organizer onboarding instructions.
+- [x] Verify desktop and mobile rendering, check TypeScript and tests, and save the completed project checkpoint.
+- [x] Add real tRPC public-record queries and a database-backed homepage surface with a transparent preview fallback while launch records are empty.
+- [x] Implement persisted workflow procedures for player profile creation, lobby creation, result submission, referee review, and disputes.
+- [x] Add organization owner and collaboration-role authorization checks for Player, Captain, Organizer, Referee, and Admin workflows.
+- [x] Extend test coverage for status transitions, event configuration, organization management roles, scoring, and rating sample-size utilities.
+- [x] Migrate the public tournament, player, squad, rankings, tryout, and news routes to database-backed queries with clear empty states and an explicit preview fallback until organizers provide launch content.
+- [x] Add authenticated dashboard forms for all persisted squad, lobby, score-entry, referee-review, and dispute procedures.
+- [x] Re-run full verification, correct checklist status, and save the completed project checkpoint.
+- [x] Define Free Scrim and Paid Scrim tiers, their registration lifecycle, capacity, entry-fee disclosure, and payment-status boundary.
+- [x] Add scrim registration, payment-status, lobby allocation, and automatic verified-result standings structures with server-side calculation utilities.
+- [x] Build a public Scrims directory with Free Scrims and Paid Scrims filters, tier disclosures, availability, and standings links.
+- [x] Build authenticated organizer forms to publish a scrim, manage registrations, assign lobbies, and submit results.
+- [x] Build captain-facing team registration and paid-scrim payment-confirmation workflow without collecting funds until a payment provider is configured.
+- [x] Generate automated standings after verified results and prevent unverified or contested results from contributing to the table.
+- [x] Test scrim registration, capacity, verified-result standings, and tier/payment-status rules; verify responsive UI and save a checkpoint.
+- [x] Build an authenticated organizer scrim-management view to review registrations, mark payment states, approve or waitlist teams, and assign lobbies.
+- [x] Add a scrim operations panel that links the existing match result submission and referee review workflow to a selected scrim.
+- [x] Re-verify scrim routes and save the completed scrims checkpoint.
+- [x] Define the one-Facebook-account-to-one-player legacy rule, recovery restrictions, consent language, and administrator-only exception process.
+- [x] Add player legacy claims, linked Facebook app-scoped identity, screenshot evidence, extraction confidence, duplicate-detection fingerprint, and review-state data structures.
+- [x] Add a no-paid-service screenshot extraction pipeline that supports structured manual entry now and local browser OCR, without calling a paid recognition service.
+- [x] Build a transparent ranking calculation that awards only accepted screenshot evidence, excludes unaccepted and duplicate records, and always displays an accepted-evidence sample-size warning.
+- [x] Build player-facing legacy claim and screenshot submission screens plus an administrator review queue for evidence and exceptional identity recovery.
+- [x] Document the Facebook app setup required for a real OAuth connection, the privacy model, anti-fraud controls, and free/manual alternative if no Meta app is configured.
+- [x] Test ranking eligibility, Facebook credential validity, duplicate-evidence exclusions, and review-state controls; verify desktop and mobile UI and save a checkpoint.
+- [x] Make the Facebook callback state validation independent of cookie-parsing middleware and verify the legacy claim callback path.
+- [x] Build an administrator-only Recovery Pending legacy exception workflow with recorded decision notes.
+- [x] Add test coverage for screenshot duplicate rejection, review authority, ranking eligibility, and Facebook legacy callback edge cases.
+- [x] Re-run validation and save the completed player legacy and screenshot-ranking checkpoint.
+- [x] Add a route-contract test for Facebook login state creation and callback state validation before token exchange.
+- [x] Re-run final validation and save the completed player legacy and screenshot-ranking checkpoint.
+- [x] Define concise role manuals for Player, Captain, Tournament Organizer, Scrim Organizer, Referee, and Admin with prerequisites, actions, status meanings, and escalation paths.
+- [x] Write a durable role-based platform manual and align its terminology with the published competition, scrim, evidence, payment-status, and legacy workflows.
+- [x] Build a public How to Use route with role switching, step-by-step instructions, quick-start links, and mobile-friendly navigation.
+- [x] Link the manual from public navigation and relevant action pages so players and organizers can find help at the point of need.
+- [x] Verify manual content and responsive usability, then save the completed user-manual checkpoint.
+- [x] Add contextual How to Use links to player legacy, scrims, and command-center workflows.
+- [x] Re-verify the manual and linked workflow pages, then save the completed user-manual checkpoint.
+- [x] Retain the current project version after the requested rollback was cancelled.
+- [x] Explain the viable GitHub-based deployment path for a Node, database, authentication, and storage application without relying on GitHub Pages.
+- [x] Record that the requested restore to version 2069fe2a was cancelled by the user and keep the current project state unchanged.
+- [x] Explain the viable GitHub-based deployment path for a Node, database, authentication, and storage application without relying on GitHub Pages.
+- [x] Diagnose the mobile How to Use layout failure, including role selector wrapping, content overflow, and touch-target readability.
+- [x] Repair the phone layout for the role selector, guide panels, status reference, and escalation actions without degrading desktop presentation.
+- [x] Verify the repaired How to Use page at phone breakpoints, save a checkpoint, and report the website assessment.
+- [x] Save the verified mobile How to Use repair checkpoint and deliver the requested candid website assessment.
+- [x] Document the GitHub export workflow and explain why GitHub Pages cannot host the project’s server, database, authentication, and storage features.
+- [x] Provide step-by-step deployment paths for the current built-in production hosting and an optional GitHub-connected external full-stack host.
+- [x] Include production validation, environment-variable, Meta callback, domain, rollback, and collaborator access steps in the publishing guide.
+- [x] Prepare a safe external handoff package containing source code, migrations, documentation, and configuration templates while excluding dependencies, logs, generated build artifacts, and secrets.
+- [x] Add an external setup guide explaining installation, required environment variables, database migration, storage, Facebook Login, deployment, and limitations outside Manus.
+- [x] Validate the archive contents and deliver the complete downloadable project handoff.
+- [x] Define a conversion-focused launch campaign for PUBG Mobile players, teams, and organizers using original DropZone BD messaging and identity.
+- [x] Create an original cinematic campaign poster suitable for social media promotion with the live website address and clear call to action.
+- [x] Produce a short original 10-second vertical intro Reel that introduces DropZone BD’s competitive identity without using protected PUBG assets or logos.
+- [x] Package final marketing assets with recommended captions, platform formats, and publishing guidance for Facebook, Instagram, TikTok, and Discord.
+- [x] Deliver the current original 10-second vertical Reel as the launch-ready social asset; retain a 15-second extension as an optional future enhancement when generation capacity is available.
+- [x] Analyze the supplied intro-video reference for its pacing, visual hierarchy, transition style, typography, and interaction language.
+- [x] Create an original DropZone BD website-intro concept that adopts the reference’s useful presentation patterns without copying its assets, text, or branding.
+- [x] Build an interactive DropZone BD homepage browser-carousel with original Scrims, Verified Rankings, and Tournaments slides, previous/next controls, dots, parallax layering, and mobile accessibility.
+- [x] Create a matching original website-intro video using the carousel sequence, motion language, and campaign palette when video-generation capacity is available.
+- [x] Validate carousel keyboard/touch behavior, desktop/mobile layout, and homepage performance before saving a release checkpoint.
+- [x] Verify mobile carousel controls and pagination interactions, perform a focused homepage response check, and save the carousel release checkpoint.
+- [x] Complete a manual mobile interaction pass for carousel navigation controls and pagination dots, then save the verified carousel checkpoint.
+- [x] Create, validate, and render a 16:9 DropZone BD browser-carousel intro master aligned to the homepage/reference format; retain the completed 9:16 version as its social adaptation.
+- [x] Audit all current database tables, tRPC procedures, authorization paths, and test coverage for squads, tournaments, registrations, match results, and room credentials.
+- [x] Enforce captain/team authorization, duplicate-registration prevention, and organizer/admin-only result submission across tournament workflows.
+- [x] Add protected room-credential storage and access logic restricted to approved registrations for verified teams.
+- [x] Implement or confirm server-side PUBG placement-and-kill scoring with real-time tournament standings aggregation.
+- [x] Add isolated diagnostic fixtures representing eight squads, two active tournaments, registrations, matches, and standings without populating live production data.
+- [x] Run schema/API diagnostics, migrations if required, fixture tests, project tests, TypeScript checks, and publish the audited backend update.
+- [x] Enforce squad-captain authority on captain-facing tournament dispute workflows and add regression coverage.
+- [x] Save and publish the completed backend audit checkpoint after the final authorization regression check.
+- [x] Define safe QA boundaries and distinguish live production data from isolated fixtures and authentication-dependent checks.
+- [x] Test visitor homepage performance, mobile responsiveness, navigation, and public call-to-action routes.
+- [x] Test account/session, squad captain, tournament registration, room-access, and restricted authorization flows using available safe evidence.
+- [x] Test administrator permission guards, tournament scoring, standings, database integrity, API health, and runtime logs.
+- [x] Autofix any reproducible QA defects, rerun affected checks, and publish a detailed role-based system diagnostic report.
+- [x] Replace the static tournament-detail route with a database-backed public event detail that consumes live provisional and verified standings.
+- [x] Publish the QA autofix and confirm the live production tournament-detail route no longer renders static showcase standings.
+- [x] Re-run the public production QA checks after the autofix release and update the diagnostic report with post-release evidence.
+- [x] Document the separate authenticated staging QA pass required with dedicated organizer and captain test accounts; defer execution until safe credentials are available.
+- [x] Re-run the complete public production QA sweep after the autofix across homepage, phone viewport, Tournaments, Rankings, Rules, CTA routing, and the corrected tournament-detail behavior.
+- [x] Update the diagnostic report with the complete post-release public QA sweep and save the final QA checkpoint.
+- [x] Fix the mobile rankings category rail so all leaderboard categories are intentionally reachable without being clipped by the page shell.
+- [x] Verify the published mobile rankings rail at a live production phone viewport and exercise the published Enter Competition CTA after the final release.
+- [x] Add the final live phone/CTA verification evidence to the QA report and save the concluding QA checkpoint.
+- [x] Save the concluding QA checkpoint after the final live mobile-rail, CTA, and report updates.
+- [x] Run and document a complete live production mobile/public sweep across homepage, Tournaments, Rankings, Rules, Enter Competition, and the corrected tournament detail; then save the final QA state.
+- [x] Audit the OAuth-backed authentication flow and identify the safe mechanism for creating testable user and captain sessions without weakening production access control.
+- [x] Complete any missing player, squad captain, roster, tournament-registration, and room-access workflow UI or backend requirements found during the audit.
+- [x] Document the authenticated user/captain test boundary: preserve real OAuth, validate equivalent isolated authorization and workflow rules automatically, and defer a provider-login round trip until a dedicated staging identity exists.
+- [x] Reassess visitor, user/captain, and administrator readiness with documented residual risks rather than an unqualified 100/100 claim.
+- [x] Enable player-led squad creation without requiring organization ownership, while preserving organizer-owned squad controls.
+- [x] Add an authenticated captain workspace for roster invitations, invite acceptance, tournament registration status, and approved room access without raw internal-ID entry.
+- [x] Permit an authorized approved-squad captain to submit that squad’s result while preserving organizer/referee/admin review authority.
+- [x] Add isolated end-to-end regression scenarios for player profile, captain squad, roster invite, tournament registration, room protection, score submission, dispute, and review flows.
+- [x] Add a true isolated router-level captain lifecycle suite that exercises profile, squad creation, invitation response, registration, room access, score submission, dispute, and review in sequence with disposable QA records.
+- [x] Re-run full tests, TypeScript, and production build after the real captain lifecycle suite passes, then update the readiness report with that evidence.
+- [x] Resolve every reproducible regression found in the autonomous role-based test pass and publish a measured readiness report.
+- [x] Reduce the production build’s initial JavaScript payload with route-level code splitting and revalidate all routes after the non-functional optimization.
+- [x] Trace and correct the 5 Warriors Fate / 5WF squad identity so its user-created name and tag persist and display consistently instead of a showcase team label.
+- [x] Audit all squad records, display fallbacks, public API responses, and team-detail routes for stale, duplicated, or incorrectly substituted team identities.
+- [x] Run a comprehensive self-directed diagnostic across public routes, protected API guards, database integrity, console/network logs, forms, and desktop/mobile layouts.
+- [x] Autofix every reproducible data, routing, display, and usability defect found; add regression coverage and publish the diagnostic release.
+- [x] Archive the older empty duplicate Ji Thirty Seven record without deleting it, retain the newer record, and prevent future active duplicate squad names and tags.
+- [x] Clearly identify roster-pending squads in public team views so new user-created teams are not mistaken for fallback or substituted data.
+- [x] Replace legacy static player and match detail routes so unknown links never display Rafin VX, NOVA-9, or other showcase identities as user records.
+- [x] Keep the public homepage database-first whenever live records exist, with illustrative content visibly bounded to an empty-platform preview state.
+- [x] Prevent a player from creating or accepting an additional active squad membership until their existing membership is released.
+- [x] Trace every player, squad, tournament, and scrim creation CTA that currently routes to the generic Command Center setup panel.
+- [x] Create distinct, easy-to-navigate player profile, captain squad, tournament organizer, and scrim organizer entry flows with correct role guidance.
+- [x] Rewire public and in-workspace CTAs so every action opens its corresponding form or dedicated workspace instead of the generic organizer setup panel.
+- [x] Test desktop and mobile task navigation, authentication gates, and task-specific form visibility; publish the completed workflow-navigation release.
+- [x] Remove the Scrim format from the dedicated tournament builder so scrims are created only through the separate Scrim Publisher workspace.
+- [x] Add a plain-language Captain explainer that clearly distinguishes player, captain, organizer, referee, and administrator authority.
+- [x] Standardize the navigation pattern across player, captain, organizer, tournament, scrim, and results workspaces while preserving clear task-specific forms.
+- [x] Smooth creation workflows with visible prerequisites, next-step guidance, and direct links between related task panels.
+- [x] Verify captain guidance and all revised workspace navigation at desktop and mobile sizes, then publish the usability update.
+- [x] Audit existing CSS and component motion for expensive properties, repeated animation, animation conflicts, and mobile performance risk.
+- [x] Establish shared GPU-friendly motion tokens, interaction timing, loading behavior, and prefers-reduced-motion safeguards.
+- [x] Upgrade key navigation, workspace, card, button, and route-loading interactions to feel polished without blocking input or layout.
+- [x] Validate animation behavior and performance safeguards at desktop and phone widths, run regression checks, and publish the motion update.
+- [x] Add lightweight transform-and-opacity entrance motion to carousel slide changes and staged page content without persistent animation loops.
+- [x] Audit public-safe player, squad, tournament, scrim, organization, and article data to define a consistent searchable record contract.
+- [x] Build a global search menu with immediate compact results, record-type labeling, player squad and overall-rank context, and direct-detail links.
+- [x] Add an expandable full-results view with filters so same-name records remain clearly differentiated by type and metadata.
+- [x] Add regression coverage for search result shaping and matching; validate desktop/mobile search interactions and publish the feature.
+- [x] Keep the global search trigger touch-accessible in the mobile header even when desktop header tools are hidden.
+- [x] Restore the initial JavaScript bundle below the build warning threshold by lazy-loading the search command menu and its dependencies.
+- [x] Add in-platform notification records and a notification center for invitations, registration, check-in, room-release, result-review, and dispute status changes.
+- [x] Add secure tournament check-in windows and captain attendance confirmation, with organizer visibility into ready, late, and absent squads.
+- [x] Upgrade tryout applications with player context, shortlist/rejection decisions, and captain review tools.
+- [x] Add public squad comparison, verified player match history, and region/role discovery filters.
+- [x] Add secure organizer collaboration invitations and limited staff permissions for referees and co-organizers.
+- [x] Enhance public tournament operations views with schedules, registration/check-in state, match timeline, and verified results.
+- [x] Integrate the available safe Discord-notification path or document the concrete configuration required before it can be activated.
+- [x] Run a full self-directed bug, data-integrity, authorization, performance, accessibility, desktop/mobile, and runtime diagnostic; fix every reproducible issue.
+- [x] Add regression coverage for each new secure workflow, run tests/typechecks/build, verify production, and publish the completed roadmap release.
+- [x] Replace organizer-side raw record-ID inputs with scoped event, match, squad, and result selectors wherever the current user has authorized context.
+- [x] Audit and remove only orphaned agent-created `qa-captain-*` test records that remain visible after interrupted lifecycle tests, preserving all user-created records.
+- [x] Add a clear in-context path from player-and-squad discovery to the new public squad-comparison tool.
+- [x] Replace the remaining public Players directory CTA that still points to the generic Command Center with the dedicated player-profile workspace.
+- [x] Replace remaining live public tournament and verified-profile fallbacks that still route to the generic Command Center with focused record or workspace destinations.
+- [x] Resolve the tournament-registration ORM column mapping drift found by the database audit and revalidate every registration, check-in, and standings workflow.
+- [x] Retire the legacy direct collaboration grant path and raw-ID organizer Results and Access controls in favor of acceptance-based invitations and the scoped Operations desk.
+- [x] Separate loading, failed, and unavailable-event states on the public tournament operations route so invalid or unpublished slugs never appear to load indefinitely.
+- [x] Include platform administrators in the scoped organizer operations context so the selector-based interface matches their existing server-authorized tournament responsibilities.
+- [x] Complete the missing responsive styling for the public tryout application detail and form layout.
+- [x] Add a private personal dashboard that shows the signed-in user’s account, player profile, squad and competition activity, notifications, and a secure logout control.
+- [x] Add a clear personal-dashboard entry point in the global account navigation without exposing private information to visitors.
+- [x] Add regression coverage and desktop/mobile verification for the personal dashboard, authentication gate, and logout flow before publishing.
+- [x] Ensure personal-dashboard summary totals are calculated from each user’s full private record rather than only the recent-list display limits.
+- [x] Add an interactive visual dashboard with role-aware icons, clearer activity cards, and direct task actions for each signed-in user.
+- [x] Add a personal onboarding checklist that accurately reflects each user’s profile, verification, squad, and participation readiness.
+- [x] Add self-service account settings for safe player-profile edits and notification preferences.
+- [x] Add account-scoped saved follows for players, squads, tournaments, and tryouts, with safe watchlist controls.
+- [x] Add an event-readiness view that shows each user only their authorized upcoming registrations, check-in deadline, lobby context, and action.
+- [x] Add organizer event templates to speed up repeat tournament and scrim creation without bypassing review or role boundaries.
+- [x] Add immutable operational audit-log records and an authorized organizer or administrator audit viewer.
+- [x] Add a protected moderation queue and reporting workflow for evidence, roster, or competition concerns without inventing public claims.
+- [x] Add stability safeguards: write-rate limits, structured event diagnostics, safe export guidance, and retained data-integrity checks.
+- [x] Improve empty states and connected navigation so every account state offers an appropriate next action.
+- [x] Add comprehensive regressions and desktop/mobile/production validation for the enhancement release, then publish it.
+- [x] Preserve an existing player biography when it is loaded and saved through the new personal dashboard settings form.
+- [x] Remove the leaked `qa-captain-*` disposable records exposed by the failed enhancement regression and confirm no public QA data remains.
+- [x] Correct the integrity diagnostic so it flags a registration when either its tournament or squad reference is missing.
+- [x] Add a real pairing-aware tournament bracket and round progression workflow that never invents eliminations or advancement data.
+- [x] Add map-by-map verified competition analytics for players and squads, with transparent sample-size context.
+- [x] Add roster-lock dates, approved squad-substitution requests, and event-specific roster history for organizers and captains.
+- [x] Add administrator-reviewed organizer verification status with transparent scope, without self-issued or paid badges.
+- [x] Add evidence-submission checklists that guide users to provide complete record-specific material without exposing private credentials.
+- [x] Add season definitions, transparent seasonal points, divisions, and archived season standings.
+- [x] Add a private player availability calendar and captain-safe role/availability discovery.
+- [x] Add organizer bulk registration review with mandatory status reasoning and retained audit entries.
+- [x] Add an in-platform match-day announcement composer for authorized organizers, without external delivery until configured.
+- [x] Add a verified LFT and LFO board linked to real player and squad records.
+- [x] Add a consolidated owner-admin command center with safe role management, role requests, platform health status, and authorized operations links.
+- [x] Refine existing dashboard and operations interfaces for clearer iconography, navigation, responsive feedback, and accessible empty states.
+- [x] Prepare a current downloadable source package that excludes secrets, local dependencies, runtime logs, and build artifacts.
+- [x] Write a beginner-safe deployment guide covering domain purchase, DNS, database, OAuth, storage, environments, deployment, monitoring, backups, and rollback.
+- [x] Validate new workflows, privacy controls, mobile/desktop experience, build, and external handoff package; publish the final release.
+- [x] Correct the overlapping recruitment-manager form controls discovered during desktop visual verification.
+- [x] Remove the avoidable player-legacy console error for signed-in users without a profile by returning the existing guided prerequisite state rather than a failed query.
+- [x] Add a production-readiness control center with an event-day checklist, current platform health, and concise role-bound launch guidance.
+- [x] Add a controlled pilot-event preparation workflow that creates no public competition records or fabricated results.
+- [x] Write a production operations runbook covering pre-event, event-day, post-event, incident, dispute, and cancellation handling.
+- [x] Write a role-specific browser test matrix and a production launch-verification checklist for owner, admin, organizer, captain, referee, and player accounts.
+- [x] Document backup/recovery, monitoring, real OAuth integration, and custom-domain tasks that require external account ownership or a manual operational decision.
+- [x] Validate the readiness controls, documentation, privacy boundaries, desktop/mobile layouts, tests, build, and source handoff; publish the readiness release.
+- [x] Define and execute a reproducible 1,000-check QA matrix covering public routes, responsive layouts, navigation, accessibility signals, role guards, build, and data integrity without modifying real competition records.
+- [x] Inspect phone, tablet, laptop, and desktop presentations for visible overflow, unreadable content, broken navigation, and poor empty/loading/error states.
+- [x] Audit current browser/server logs, database integrity, public/private data boundaries, and deployment behavior for reproducible defects.
+- [x] Fix reproducible QA defects, add regression coverage where feasible, rerun the affected checks, and document any remaining real-account or live-event limits.
+- [x] Write and deliver a detailed QA report with test counts, evidence, findings, fixes, device scope, residual risks, and an updated measured readiness score.
+- [x] Prevent the desktop navigation label “How to Use” from wrapping into a distracting vertical stack while retaining readable phone navigation.
+- [x] Upgrade direct production dependencies with available security fixes, verify the lockfile audit improves, and document any remaining transitive advisories that require upstream releases or a larger compatibility review.
+- [x] Add keyboard-accessible skip-to-content behavior and route-focus management so long navigation and route changes are easier to use without a pointer.
+- [x] Add a concise reusable mobile return-to-top control for long information and workspace pages, respecting reduced-motion preferences.
+- [x] Improve empty organizer event-control states with direct, role-safe next actions that reduce first-time confusion without creating public showcase data.
+- [x] Revalidate the user-experience refinements across phone and laptop views, automated checks, builds, integrity safeguards, and source packaging; publish the final handoff.
+- [x] Fix the missing My Account link on mobile viewports and ensure it is accessible across all phone aspect ratios.
+- [x] Define and execute a reproducible 2,000-plus-check end-to-end QA matrix covering public visitors, players, captains, organizers, referees, administrators, owners, registrations, and granular interactive states using isolated QA records only.
+- [x] Inspect animation, loading, error, focus, menu, form, touch, and responsive behavior on narrow phones, Samsung-wide phones, tablets, laptops, and wide desktops.
+- [x] Audit authorization, privacy boundaries, API routes, fresh runtime logs, build output, data integrity, and cleanup after the role-based QA workflows.
+- [x] Fix each reproducible defect found during the 2,000-plus-check campaign, add proportional regression coverage, rerun affected checks, and retain no QA data.
+- [x] Write and deliver a detailed 2,000-plus-check QA report, including tested journeys, pass/fail counts, fixes, device coverage, residual limits, and updated readiness assessment.
+- [x] Remove the duplicate desktop My Account entry while retaining the guaranteed mobile-menu fallback and Samsung-wide-phone header access.
+- [x] Assess Netlify Drop compatibility for the current full-stack application and provide beginner-safe, exact hosting guidance without suggesting a broken static deployment.
+- [x] Compare current free-tier full-stack hosting options against DropZone BD’s database, API, authentication, storage, private-data, and custom-domain requirements; provide a beginner-safe recommendation and exact next steps.
+- [x] Add a secure custom in-app notification composer with server-authorized recipient selection, clear delivery status, private recipient isolation, audit logging, regression coverage, and mobile-friendly controls.
+- [x] Restrict custom-notification destinations to safe internal DropZone paths, including rejection of protocol-relative paths.
+- [ ] Prepare a Codex-specific editing guide and a refreshed clean source package containing the complete current frontend, backend, data schema, tests, and safe configuration handoff.

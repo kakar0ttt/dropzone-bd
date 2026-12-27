@@ -1,0 +1,11 @@
+{
+  "baseUrl": "http://127.0.0.1:3000",
+  "routes": 35,
+  "profiles": 4,
+  "cycles": 8,
+  "requests": 1120,
+  "checks": 4480,
+  "failures": 0,
+  "passed": 4480,
+  "observations": []
+}
