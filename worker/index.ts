@@ -501,6 +501,44 @@ export default {
       });
     }
 
-    return env.ASSETS.fetch(request);
+    const assetResponse = await env.ASSETS.fetch(
+      new Request(request.url, { method: request.method })
+    );
+    const headers = new Headers(assetResponse.headers);
+    const existingEtag = headers.get("etag");
+    if (existingEtag) {
+      headers.set("etag", existingEtag.replace(/"$/, '-ct2"'));
+    }
+    const existingCt = (headers.get("content-type") ?? "").toLowerCase();
+    if (!existingCt || existingCt.startsWith("text/plain") || existingCt.startsWith("application/octet-stream")) {
+      const p = url.pathname.toLowerCase();
+      if (p.endsWith(".js") || p.endsWith(".mjs")) {
+        headers.set("content-type", "application/javascript; charset=utf-8");
+      } else if (p.endsWith(".css")) {
+        headers.set("content-type", "text/css; charset=utf-8");
+      } else if (p.endsWith(".json")) {
+        headers.set("content-type", "application/json; charset=utf-8");
+      } else if (p.endsWith(".svg")) {
+        headers.set("content-type", "image/svg+xml");
+      } else if (p.endsWith(".png")) {
+        headers.set("content-type", "image/png");
+      } else if (p.endsWith(".jpg") || p.endsWith(".jpeg")) {
+        headers.set("content-type", "image/jpeg");
+      } else if (p.endsWith(".webp")) {
+        headers.set("content-type", "image/webp");
+      } else if (p.endsWith(".ico")) {
+        headers.set("content-type", "image/x-icon");
+      } else {
+        headers.set("content-type", "text/html; charset=utf-8");
+      }
+    }
+    if (url.pathname.startsWith("/assets/") && !headers.get("cache-control")) {
+      headers.set("cache-control", "public, max-age=31536000, immutable");
+    }
+    return new Response(assetResponse.body, {
+      status: assetResponse.status,
+      statusText: assetResponse.statusText,
+      headers,
+    });
   },
 };
